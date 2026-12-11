@@ -1,3 +1,4 @@
+```
 Nino
 25
 Zugdidi
@@ -8,3 +9,4 @@ study sessions: 6
 string
 number
 boolean
+```
