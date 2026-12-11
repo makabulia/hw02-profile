@@ -1,4 +1,4 @@
-//profile.js
+// profile.js - my profile card
 const firstName="Nino"
 console.log(firstName)
 let age=25
